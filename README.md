@@ -15,7 +15,7 @@ Two questions about reusing public PROTAC data to test a mechanistic prediction:
 ## Structure
 
 ```
-README.md  CITATION.cff  LICENSES.md  SHA256SUMS.txt
+README.md  CITATION.cff  LICENSE  SHA256SUMS.txt
 documents/   evidence ledger, expected values, protocol, data dictionary, figures
 scripts/     verification and figure code, with pinned dependencies
 ```
@@ -27,7 +27,7 @@ Start with [claim_evidence.tsv](documents/claim_evidence.tsv), then follow its r
 | Folder | File | Content |
 |---|---|---|
 | root | `README.md` | This guide |
-| root | `CITATION.cff`, `LICENSES.md`, `SHA256SUMS.txt` | Citation metadata, rights by file, and checksums of every other file (with paths) |
+| root | `CITATION.cff`, `LICENSE`, `SHA256SUMS.txt` | Citation metadata, rights by file, and checksums of every other file (with paths) |
 | `documents/` | `claim_evidence.tsv` | One row per claim of the Viewpoint, with the files and sources that support it |
 | `documents/` | `pair_audit.tsv` | Evidence status of the seven degrader pairs against gates G1 to G4 |
 | `documents/` | `source_manifest.tsv`, `source_versions.tsv` | Sources inspected (DOI, accession, locator) and the frozen external numerical input |
@@ -78,4 +78,4 @@ No publisher workbook, structural coordinate archive or raw mass spectrum is red
 
 ## Rights and citation
 
-Curation, tables, documentation and figures: CC BY 4.0. Code (`scripts/reproduce.py`, `scripts/make_figures.py`): MIT License. Original studies and datasets remain under their own terms. Please cite this repository (https://github.com/rocco-b/PROTAC; see [CITATION.cff](CITATION.cff)) and cite the original sources for scientific credit. See [LICENSES.md](LICENSES.md) for the rights by file.
+Curation, tables, documentation and figures: CC BY 4.0. Code (`scripts/reproduce.py`, `scripts/make_figures.py`): MIT License. Original studies and datasets remain under their own terms. Please cite this repository (https://github.com/rocco-b/PROTAC; see [CITATION.cff](CITATION.cff)) and cite the original sources for scientific credit. See [LICENSE](LICENSE) for the rights by file.
