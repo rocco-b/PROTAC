@@ -1,0 +1,45 @@
+source_id	accession_or_doi	source	url	locator	inspection_scope
+S01	10.1126/sciadv.ado6492	Crowe et al.	https://doi.org/10.1126/sciadv.ado6492	Figure 2A–C; Figures S6–S7; Figure 5D–E	Article and supplement in original audit
+S02	PXD049043	PRIDE processed peptide table	https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD049043/peptides.txt	Header; Experiment/Intensity Ube2D1_* labels	Inventory and processed table; raw spectra not reanalyzed
+S03	PXD053502	PRIDE in-cell diGly dataset	https://www.ebi.ac.uk/pride/archive/projects/PXD053502	File index and SDRF biological replicate field; see S33	Public metadata and SDRF in original audit; raw spectra not reanalyzed
+S04	PXD049047	PRIDE crosslink dataset	https://www.ebi.ac.uk/pride/archive/projects/PXD049047	Title and description	Metadata only; not target acceptor-site measurements
+S05	PXD049050	PRIDE E2 charging dataset	https://www.ebi.ac.uk/pride/archive/projects/PXD049050	Title and description	Metadata only; not target acceptor-site measurements
+S06	10.1002/anie.201914396	Testa et al.	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7004083/supplementaryFiles	ANIE-59-1727-s001.pdf; Figures S4/S8/S9	Article and supplement
+S07	5T35	PDB entry for MZ1	https://www.rcsb.org/structure/5T35	Compound and construct record	Structure record; no structural recalculation
+S08	6SIS	PDB entry for macroPROTAC-1	https://www.rcsb.org/structure/6SIS	Compound and construct record	Structure record
+S09	7ZNT	PDB entry for AT7	https://www.rcsb.org/structure/7ZNT	Compound and construct record	Structure record
+S10	10.1038/s41589-022-01177-2	Hanzl et al.	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7614256/supplementaryFiles	Figures 2B and 3F–G of article; supplement; Supplementary Dataset	Article, PDF and workbook in original audit
+S11	10.1038/s41467-021-27210-x	Dongwen Lv et al.; experimentally unrelated to the Lv review in main bibliography	https://doi.org/10.1038/s41467-021-27210-x	Figure 5; note distinct BCL-2 and BCL-xL constructs	Article and data in original audit
+S12	10.1038/s41467-024-46922-4	Nayak et al.	https://doi.org/10.1038/s41467-024-46922-4	Figure S4; Source Data tabs Figure 3h, Figure 4f/4h and Supplementary Figure 10b/10d	Article, supplement and selected source-data tabs
+S13	PXD049976 / MSV000094144	Nayak quantitative proteomics	https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD049976	TMT/DIA protein abundance context	Repository record and article; not initial ubiquitination
+S14	8FY1	PDB entry for 753b with BCL-2	https://www.rcsb.org/structure/8FY1	Deposited construct and compound	PDB and local mmCIF in original audit
+S15	10.1038/s41467-026-72635-x	Asem et al.	https://doi.org/10.1038/s41467-026-72635-x	Figure 3d; Methods for NanoBRET	Article; assay timing and cell lines
+S16	MSV000098483 / PXD066062	Asem proteomics dataset	https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000098483	Six K-GG acquisitions bz72195–bz72200 in index; search/20230109_kgg_Ub_Report.txt listed	Inventory; no quantitative reanalysis of the report
+S17	10.1016/j.crmeth.2026.101505	Yu et al.	https://doi.org/10.1016/j.crmeth.2026.101505	Figures 2–3; STAR Methods for BRD4 construct	Article
+S18	10.5281/zenodo.20101292	Yu et al. kinetic assay archive v1.0	https://zenodo.org/records/20101292	README; dBET1_BRD4_exp03.txt and dBET6_BRD4_exp01.txt	Data structure and files inspected in original audit
+S19	10.1016/j.chembiol.2025.03.006	Kwiatkowski et al.	https://doi.org/10.1016/j.chembiol.2025.03.006	Bibliographic record; see S28 for 9D0W	The full supplementary material was not inspected in the original audit
+S20	10.1021/acs.jmedchem.5c01160	Collier et al.	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12434667/supplementaryFiles	jm5c01160_si_001.pdf, S11; jm5c01160_si_002.csv; see S29	PDF and compound CSV; the abundance experiment uses Cpd 37
+S21	10.1038/s41467-022-33575-4	ACBI1 ubiquitinomics study	https://doi.org/10.1038/s41467-022-33575-4	Figure 10; Supplementary Data 2	Article; record of HeLa, 300 nM, 1 h
+S22	ASMS 2025 WP 634	ACBI2 time-course poster	https://lcms.cz/labrulez-bucket-strapi-h3hsga3/asms_2025_wp_634_the_timstof_ultra_2_enables_systematic_understanding_of_ubiquitination_and_degradation_kinetics_of_degrader_drug_targets_using_slice_pasef_acquisition_schemes_4b34fb2e10.pdf	Figure 1; HEK293, 1–60 min	Poster, not a matched quantitative dataset
+S23	10.1038/s41467-022-33430-6	Kofink et al.	https://doi.org/10.1038/s41467-022-33430-6	Data Availability; verify ligand in 7Z76	Article and PDB record
+S24	8FY2	PDB entry for WH244 with BCL-2	https://www.rcsb.org/structure/8FY2	Deposited compound and construct	PDB and local mmCIF in original audit
+S25	8FY0	PDB entry for 753b with BCL-xL	https://www.rcsb.org/structure/8FY0	Different target than P03	Structure record
+S26	MSV000098483	MassIVE file listing for Asem et al.	https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=fe4bfedc9c9b4b6b936ef45d32018e52	File index; K-GG rows and processed result path	Index, not raw spectra or reanalysis
+S27	6BOY	PDB entry for dBET6 with BRD4 BD1	https://www.rcsb.org/structure/6BOY	BRD4 copy is BD1 rather than the tandem construct	Structure record
+S28	9D0W	PDB entry for Cpd 4	https://www.rcsb.org/structure/9D0W	CDK2/cyclin E1 and CRBN/DDB1	Structure record
+S29	9NYR	PDB entry for Cpd 24	https://www.rcsb.org/structure/9NYR	Exact compound in this study	Structure record
+S30	7S4E	PDB entry for ACBI1	https://www.rcsb.org/structure/7S4E	Ligand identity	Structure record
+S31	7Z76	PDB entry for compound 10	https://www.rcsb.org/structure/7Z76	Ligand is an ACBI2 analogue, not ACBI2	Structure record
+S32	PXD049043	PRIDE file list	https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD049043/files?page=0&pageSize=100	Processed peptides.txt, nine RAW files and FASTA in audited index	Inventory in original audit
+S33	PXD053502	PRIDE file list	https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD053502/files?page=0&pageSize=100	File list for reported MZ1/DMSO and blank runs	Inventory in original audit
+K01	10.1021/acsptsci.5c00247	Hanl et al.	https://doi.org/10.1021/acsptsci.5c00247	Tables 2–3 and assay methods	Within-study compound correspondence and readout types
+K02	10.1038/s41467-026-78239-9	Cheng et al.	https://www.nature.com/articles/s41467-026-78239-9	Figures 3A and 5B–D; Methods	Distinct tags; Fig. 3A is a 24 h reporter comparison for PSIRC3
+K03	10.1021/acschembio.8b00692	Riching et al.	https://doi.org/10.1021/acschembio.8b00692.s001	Main Figures 2 and 4 and supplementary Figure S2	Reporter-dependent profiles and distinct contexts
+K04	10.1038/s41467-026-78239-9 / Source Data	Cheng et al. publisher workbook	https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-78239-9/MediaObjects/41467_2026_78239_MOESM4_ESM.xlsx	Figure 5B and Figure 5C; see btk_workbook_map.tsv	Workbook used for exact grid overlap and descriptive RLU normalization
+K05	10.1038/s41589-021-00878-4	Imaide et al.	https://doi.org/10.1038/s41589-021-00878-4	Figure 2; Extended Data Figures 6b and 7b	Probe and controls; other comparisons use distinct measurements
+K06	10.1021/acs.jmedchem.6c02045	Tsymliakov et al.	https://doi.org/10.1021/acs.jmedchem.6c02045.s003	Figure S2; read with compound CSV .s002	Selected HiBiT curves; no verified paired direct cellular engagement series
+K07	10.1021/acs.jmedchem.6c00871	Engstrom et al.	https://doi.org/10.1021/acs.jmedchem.6c00871.s001	Figure S20 and assay definitions	Ligase engagement or permeability vs degradation potency
+K08	10.1021/acs.jmedchem.6c00383	Weckesser et al.	https://doi.org/10.1021/acs.jmedchem.6c00383	Methods for NanoBRET and cellular degradation kinetics	Target engagement in HEK293T, AURKA kinetics in K562
+K09	10.1038/s41467-026-74489-9	NUDT5 degrader study	https://doi.org/10.1038/s41467-026-74489-9	Figure 3 and Figure S6	Engagement and kinetics for one active degrader; mechanistic control
+K10	10.1038/s41467-020-17997-6	Guo et al.	https://doi.org/10.1038/s41467-020-17997-6	Cellular engagement and degradation assays	Cell context and endpoint differ
+K11	10.1038/s41467-023-44237-4	BTK/DCAF1 study	https://doi.org/10.1038/s41467-023-44237-4	Cellular engagement and degradation assays	Cell context and endpoint differ

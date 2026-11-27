@@ -1,0 +1,11 @@
+series_id	series	source_ids	reuse_disposition	reason
+K-HDAC6	HDAC6 (Hanl et al.)	K01	within_study_only	Seven compound IDs link Tables 2–3 in the same HeLa HDAC6–HiBiT line; tracer IC50 is not occupancy at kinetics doses.
+K-BTK	BTK–CRBN (Cheng et al.)	K02;K04	descriptive_only	Independent study; two Ramos reporters; only 1000 nM shared, with little engagement signal discrimination there.
+K-BRD4-R	BRD4 (Riching et al.)	K03	descriptive_only	MZ1/dBET1; target engagement and main kinetics use different reporters. MZ1 illustrates the importance of construct matching.
+K-BRD4-I	BRD4/SIM1 (Imaide et al.)	K05	not_aligned	Matched engagement involves a probe and controls; other comparators use different readouts such as post-preincubation residence.
+K-HDAC6-T	HDAC6 (Tsymliakov et al.)	K06	not_verified	Selected degradation kinetics; a paired direct cellular engagement series was not verified in the inspected files.
+K-BET-E	BET (Engstrom et al.)	K07	not_aligned	E3 ligand engagement/permeability and BRD4 degradation potency do not provide target engagement and rate.
+K-AURKA	AURKA / PTK2 with DCAF1 (Weckesser et al.)	K08	not_aligned	Direct engagement and AURKA kinetics are in different cellular backgrounds.
+K-NUDT5	NUDT5	K09	not_aligned	One active matched degrader; nonrecruiting control assessed for no degradation at an endpoint, not a multi-analogue matched kinetic test.
+K-BTK-G	BTK (Guo et al.)	K10	not_aligned	Transfected binding system and degradation endpoints in other cell systems do not match.
+K-BTK-D	BTK–DCAF1	K11	not_aligned	Transfected binding system and degradation endpoints in other cell systems do not match.

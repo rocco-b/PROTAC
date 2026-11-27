@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite this repository and the original sources identified in its manifest."
+title: "Evidence Reuse Audit for Mechanistic Predictions with Public PROTAC Data"
+type: dataset
+authors:
+  - family-names: Buccheri
+    given-names: Rocco
+    affiliation: "Department of Drug and Health Sciences, University of Catania, 95123 Catania, Italy"
+  - family-names: Rescifina
+    given-names: Antonio
+    affiliation: "Department of Drug and Health Sciences, University of Catania, 95123 Catania, Italy"
+    orcid: "https://orcid.org/0000-0001-5039-2151"
+version: 1.0.0
+repository-code: "https://github.com/rocco-b/PROTAC"
+license: CC-BY-4.0
+abstract: "Evidence ledger, workbook cell map and verification code for a JCIM Viewpoint on whether published PROTAC data can test a mechanistic prediction: an audit of seven degrader pairs for a first-ubiquitin-transfer comparison, and a recheck of published BTK source data."
+keywords:
+  - PROTAC
+  - assay provenance
+  - targeted protein degradation
+  - data reuse

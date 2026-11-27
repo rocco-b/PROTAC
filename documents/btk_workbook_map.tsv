@@ -1,0 +1,4 @@
+compound	degradation_sheet	deg_first_active_row	deg_vehicle_row	engagement_sheet	eng_first_active_row	eng_vehicle_row	cols_15_min	cols_30_min	cols_60_min	eng_cols_0_to_30_min
+PSIRC3	Figure 5B	5	12	Figure 5C	5	12	D:F	G:I	J:L	D:U
+PSIRC6	Figure 5B	20	27	Figure 5C	21	28	D:F	G:I	J:L	D:U
+PSIRC8	Figure 5B	35	42	Figure 5C	35	42	D:F	G:I	J:L	D:U

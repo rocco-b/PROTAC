@@ -1,0 +1,9 @@
+claim_id	claim	ledger	source_ids	limitation
+C01	No eligible pair, four blocked, three unresolved among seven inspected pairs	pair_audit.tsv	S01;S06;S10;S12;S15;S17;S19;S20;S21;S22	Purposive sample; P01 and P02 share MZ1; one full supplement not inspected.
+C02	MZ1 and macroPROTAC-1 have exact ternaries, but an initial site outcome for the macrocycle was not verified	pair_audit.tsv P01	S01;S02;S06;S07;S08	Not evidence that the macrocycle lacks ubiquitination.
+C03	The paired BCL-2 experiment uses total polyubiquitination	pair_audit.tsv P03	S12;S14;S24	A bulk readout does not specify a WT initial site rate.
+C04	p300 diGly and ternary signal come from different times and cells	pair_audit.tsv P04	S15;S16;S26	No raw spectra or processed K-GG report reanalyzed.
+C05	Ube2D1 file labels and UBE2D2 article label are unresolved	metadata_issues.tsv M01	S01;S02;S32	No inference of a reagent error.
+C06	Hanl engagement and kinetics tables share seven compounds	kinetics_screen.tsv K-HDAC6	K01	IC50 tracer displacement does not label kinetic-dose occupancy.
+C07	BTK assays share only 1000 nM, where the tracer signal is compressed (0.33-0.47 of vehicle for all three analogs from 0 to 30 min)	btk_workbook_map.tsv; btk_engagement_expected.tsv; kinetics_screen.tsv K-BTK	K02;K04	Nominal dose match only; no occupancy equivalence test, no interpolation.
+C08	Nine BTK values in Table 1, with their dispersion, reproduce from the workbook	btk_depletion_expected.tsv; btk_depletion_dispersion_expected.tsv; btk_workbook_map.tsv; reproduce.py	K04	Ratio of group means at a fixed time, not a rate constant or paired replicate analysis.
